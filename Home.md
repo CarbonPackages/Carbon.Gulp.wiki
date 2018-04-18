@@ -1,0 +1,14 @@
+# What is Carbon.Gulp?
+
+**Carbon.Gulp is a delicious blend of tasks and build tools poured into Gulp to form a full-featured modern asset pipeline for Flow Framework and Neos CMS.**
+
+## Features
+
+* Configuration with `yaml` files
+* Live reloading with [Browsersync](https://browsersync.io/)
+* Automatic update from Javascript development dependencies via [json](https://www.npmjs.com/package/json) and bash script
+* Generate configuration based on the file structure
+* Render [Sass](http://sass-lang.com) to CSS and process it with [PostCSS](http://postcss.org)
+* Render your Javascript with [Rollup JS](http://rollupjs.org)
+* Compress your Images with [imagemin](https://www.npmjs.com/package/gulp-imagemin)
+* Create SVG Sprites out of the box

@@ -26,10 +26,10 @@ If you don't want to patch your `composer.json`, you can run
 sh Build/Gulp/Distribution/Update.sh
 ```
 
-These scripts copies all necessary files from the [Distribution](Distribution)
+These scripts copies all necessary files from the [Distribution](https://github.com/jonnitto/Carbon.Gulp/blob/master/Distribution)
 folder into your root folder. If the file `package.json` already exist, the
 dependencies will get merged with the `package.json` from the distribution.
-Otherwise it will create you a [`package.json`](Distribution/Defaults/package.json)
+Otherwise it will create you a [`package.json`](https://github.com/jonnitto/Carbon.Gulp/blob/master/Distribution/Defaults/package.json)
 with all the needed settings.
 
 **Warning:** You need to install [json](https://www.npmjs.com/package/json) if

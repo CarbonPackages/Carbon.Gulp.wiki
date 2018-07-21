@@ -76,10 +76,10 @@ If you use Neos with the Mono-Repo approach ([Here you can read more about this]
 Per default, the path to the local packages is set to `['src','.src','_src','Source','LocalPackages','DistributionPackages']`. That means if you have your local packages under one of these folders, Carbon.Gulp automatically generate the configuration for you. If you want to add another path, you can edit the config under the key `global.mergeConfigFromPackages`. So, for example, your installation is set like this:
 
 ```
-src
+DistributionPackages
    └──  Vendor.Theme
        ├──  Configuration
-       │   └──  Gulp.json
+       │   └──  Gulp.yaml
        └──  Resources
            ├──  Private
            │   └──  Assets

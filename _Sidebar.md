@@ -9,5 +9,6 @@
   * [Linter](https://github.com/CarbonPackages/Carbon.Gulp/wiki/Linter)
 * Commands
   * [Overview](https://github.com/CarbonPackages/Carbon.Gulp/wiki/Overview-of-commands)
-  * Task [`scss`](https://github.com/CarbonPackages/Carbon.Gulp/wiki/yarn-scss)
-  * Task [`showConfig`](https://github.com/CarbonPackages/Carbon.Gulp/wiki/yarn-showConfig)
+  * [Task `scss`](https://github.com/CarbonPackages/Carbon.Gulp/wiki/yarn-scss)
+  * [Task `showConfig`](https://github.com/CarbonPackages/Carbon.Gulp/wiki/yarn-showConfig)
+  * [Task `sprite`](https://github.com/CarbonPackages/Carbon.Gulp/wiki/yarn-gulp-sprite)

@@ -22,8 +22,11 @@ gulp_global.yaml
 gulp_local.yaml
 package.json
 ```
- 
-In this setup, the files `Main.js` and `Main.css` get rendered into the corresponding `Public` folder.  
+
+### External, public files 
+In this setup, the files `Main.js` and `Main.css` get rendered into the corresponding `Public` folder.
+
+### Inline, privates files
 `Inline.css` and `Loader.Inline.js` get rendered into the Folder `Private/Templates/InlineAssets` because the name of the file as a) `Inline` or b) ends with `.Inline`. These files are meant to inline directly into your template. [Carbon.Eel](https://github.com/CarbonPackages/Carbon.Eel#readme) is an ideal package for this. Or, if you want it even more comfortable, you can use [Carbon.IncludeAssets](https://github.com/CarbonPackages/Carbon.IncludeAssets#readme).  
 All the paths can be adjusted via a `yaml` configuration file.
 

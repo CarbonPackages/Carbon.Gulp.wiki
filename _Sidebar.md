@@ -2,7 +2,7 @@
 * [Installation](https://github.com/CarbonPackages/Carbon.Gulp/wiki/Installation)
 * Commands
   * [Overview](https://github.com/CarbonPackages/Carbon.Gulp/wiki/Overview-of-commands)
-  * [`yarn scss`](https://github.com/CarbonPackages/Carbon.Gulp/wiki/Overview-of-commands)
+  * [`yarn scss`](https://github.com/CarbonPackages/Carbon.Gulp/wiki/yarn-scss)
   * [`yarn showConfig`](https://github.com/CarbonPackages/Carbon.Gulp/wiki/yarn-showConfig)
 * [Setup](https://github.com/CarbonPackages/Carbon.Gulp/wiki/Setup)
 * Features

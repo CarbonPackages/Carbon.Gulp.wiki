@@ -14,3 +14,4 @@
 * Render your Javascript with [Rollup JS](http://rollupjs.org)
 * Compress your Images with [imagemin](https://www.npmjs.com/package/gulp-imagemin)
 * Create SVG Sprites out of the box
+* You can create internal and external files (`.css` and `.js`), based on a file annotation.

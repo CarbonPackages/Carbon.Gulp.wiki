@@ -1,0 +1,3 @@
+If you put SVG files into the folder `Resources/Private/Sprite`, an SVG Sprite get generated into `Resources/Public/Assets/Sprite.svg`for external inclusion and an SVG Sprite get generated into `Resources/Private/Templates/InlineAssets/Sprite.svg`for internal inclusion. 
+
+All paths and foldernames can be configured via the yaml setup files. You can read more about this [here](https://github.com/CarbonPackages/Carbon.Gulp/wiki/Setup)

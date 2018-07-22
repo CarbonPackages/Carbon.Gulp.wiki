@@ -13,5 +13,5 @@
 * Render [Sass](http://sass-lang.com) to CSS and process it with [PostCSS](http://postcss.org)
 * Render your Javascript with [Rollup JS](http://rollupjs.org)
 * Compress your Images with [imagemin](https://www.npmjs.com/package/gulp-imagemin)
-* Create SVG Sprites out of the box
+* Create SVG Sprites in two variations out of the box: One for direct include, one for external use.
 * You can create internal and external files (`.css` and `.js`), based on a file annotation.

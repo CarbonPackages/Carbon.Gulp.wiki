@@ -43,3 +43,6 @@ nvm use
 # Install the package dependencies
 yarn
 ```
+
+**It is important that you will add your own dependencies with [`yarn add`](https://yarnpkg.com/en/docs/usage).
+Development dependencies will be updated on every update of the package**

@@ -27,6 +27,16 @@ In this setup, the files `Main.js` and `Main.css` get rendered into the correspo
 `Inline.css` and `Loader.Inline.js` get rendered into the Folder `Private/Templates/InlineAssets` because the name of the file as a) `Inline` or b) ends with `.Inline`. These files are meant to inline directly into your template. [Carbon.Eel](https://github.com/CarbonPackages/Carbon.Eel#readme) is an ideal package for this. Or, if you want it even more comfortable, you can use [Carbon.IncludeAssets](https://github.com/CarbonPackages/Carbon.IncludeAssets#readme).  
 All the paths can be adjusted via a `yaml` configuration file.
 
+# Ad a package to the build system
+
+Every package who has a `Gulp.yaml` inside the `Configuration` folder, get
+a entry into the configuration. If you don't want to overwrite the default settings,
+you have to create an empty `Gulp.yaml` file like this:
+
+```yaml
+---
+```
+
 # Manipulate the configuration
 
 You find the default settings in [config.yaml](https://github.com/CarbonPackages/Carbon.Gulp/blob/master/config.yaml). Please don't edit this file, because everything in the Build folder gets overridden in every update. **But you can adjust every setting in different files:**

@@ -15,3 +15,5 @@
 * Compress your Images with [imagemin](https://www.npmjs.com/package/gulp-imagemin)
 * Create SVG Sprites in two variations out of the box: One for direct include, one for external use.
 * You can create internal and external files (`.css` and `.js`), based on a file annotation.
+
+**[Here you find an example installation](https://github.com/jonnitto/CarbonGulpExample)**

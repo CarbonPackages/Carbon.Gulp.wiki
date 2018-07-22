@@ -1,0 +1,2 @@
+If you want to disable linting for a specific file, just make sure that it
+contains `.noLinter.`. This is useful if you have to include third-party files. The build pipeline itself doesn't lint your files, because it would slow down the parsing process. But I strongly recommend to use [Prettier.io](https://prettier.io)

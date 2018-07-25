@@ -14,6 +14,7 @@ Following plugins are included:
 | **[pleeease-filters](https://www.npmjs.com/package/pleeease-filters)**                 | Convert CSS shorthand filters to SVG ones                                          |
 | **[postcss-pseudoelements](https://www.npmjs.com/package/postcss-pseudoelements)**     | PostCSS plugin to add single-colon CSS 2.1 syntax pseudo selectors (i.e. :before)  |
 | **[postcss-quantity-queries](https://www.npmjs.com/package/postcss-quantity-queries)** | PostCSS plugin enabling quantity-queries                                           |
+| **[postcss-momentum-scrolling](https://github.com/yunusga/postcss-momentum-scrolling)**| PostCSS plugin add 'momentum' style scrolling behavior for elements with overflow  |
 | **[postcss-fixes](https://www.npmjs.com/package/postcss-fixes)**                       | PostCSS plugin to fix known Browser Bugs.                                          |
 | **[css-mqpacker](https://www.npmjs.com/package/css-mqpacker)**                         | Pack same CSS media query rules into one media query rule.                         |
 | **[sort-css-media-queries](https://www.npmjs.com/package/sort-css-media-queries)**     | The custom sort method (mobile-first / desktop-first) for css-mqpacker.            |
